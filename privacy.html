@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>전자서명 — 개인정보처리방침 / Privacy Policy</title>
+<style>
+  :root {
+    --ink: #202124;
+    --muted: #5f6368;
+    --line: #e0e3e7;
+    --accent: #1a73e8;
+    --bg: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #e8eaed;
+      --muted: #9aa0a6;
+      --line: #3c4043;
+      --accent: #8ab4f8;
+      --bg: #1f1f1f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, 'Malgun Gothic', 'Segoe UI', sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 16px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0; }
+  h2 { font-size: 19px; margin: 40px 0 10px; }
+  h3 { font-size: 16px; margin: 26px 0 6px; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  code {
+    background: rgba(128,128,128,.14);
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 14px;
+  }
+  .lang {
+    margin-top: 64px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+  }
+  .meta { color: var(--muted); font-size: 14px; margin-top: 48px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>전자서명 (Signature Pad)</h1>
+    <p class="sub">Google Sheets · Google Docs 부가기능 · 개인정보처리방침</p>
+  </header>
+
+  <p>본 부가기능(이하 "전자서명")은 사용자가 Google 스프레드시트 또는 Google 문서에
+  손글씨 서명을 직접 그려 넣을 수 있도록 돕는 도구입니다. 본 방침은 전자서명이
+  사용자 데이터를 어떻게 취급하는지 설명합니다.</p>
+
+  <h2>1. 수집하는 정보</h2>
+  <p><strong>전자서명은 어떠한 개인정보도 수집, 저장, 전송하지 않습니다.</strong></p>
+  <ul>
+    <li>사용자 계정 정보, 이메일 주소, 이름을 수집하지 않습니다.</li>
+    <li>문서나 스프레드시트의 내용을 읽어 외부로 보내지 않습니다.</li>
+    <li>사용자가 그린 서명 이미지를 외부 서버에 저장하지 않습니다.</li>
+    <li>분석 도구, 광고 식별자, 쿠키를 사용하지 않습니다.</li>
+  </ul>
+
+  <h2>2. 동작 방식</h2>
+  <p>사용자가 사이드바에 서명을 그리면, 해당 그림은 브라우저 안에서
+  PNG 이미지로 변환되어 현재 열려 있는 문서 또는 스프레드시트에 바로 삽입됩니다.
+  이 과정은 사용자의 Google 계정 안에서만 이루어지며, 이미지는 외부로 전송되지 않고
+  어디에도 별도로 보관되지 않습니다. 삽입이 끝나면 서명 데이터는 즉시 사라집니다.</p>
+
+  <h2>3. 요청하는 권한과 사용 목적</h2>
+  <ul>
+    <li><code>.../auth/spreadsheets.currentonly</code><br />
+      사용자가 현재 열어 둔 스프레드시트에만 접근하여, 선택한 셀 위치에
+      서명 이미지를 삽입하기 위해 사용합니다. 다른 스프레드시트에는 접근하지 않습니다.</li>
+    <li><code>.../auth/documents.currentonly</code><br />
+      사용자가 현재 열어 둔 문서에만 접근하여, 커서 위치에 서명 이미지를
+      삽입하기 위해 사용합니다. 다른 문서에는 접근하지 않습니다.</li>
+    <li><code>.../auth/script.container.ui</code><br />
+      서명을 그릴 수 있는 사이드바 화면을 표시하기 위해 사용합니다.</li>
+  </ul>
+  <p>세 권한 모두 서명 삽입이라는 단일 기능을 위해서만 사용되며,
+  다른 목적으로 사용하거나 제3자에게 제공하지 않습니다.</p>
+
+  <h2>4. 데이터 보관 및 공유</h2>
+  <p>전자서명은 서버를 운영하지 않으며 데이터베이스를 두지 않습니다.
+  따라서 보관하는 사용자 데이터가 없고, 제3자에게 판매·양도·공유하는 데이터도 없습니다.</p>
+
+  <h2>5. Google API 서비스 사용자 데이터 정책</h2>
+  <p>전자서명의 Google 사용자 데이터 사용 및 전송은
+  <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API 서비스 사용자 데이터 정책</a>(제한된 사용 요건 포함)을 준수합니다.</p>
+
+  <h2>6. 문의</h2>
+  <p>본 방침에 대한 문의는 아래 주소로 연락해 주시기 바랍니다.<br />
+  globalsales04@miraerokorea.kr</p>
+
+  <!-- ===== English ===== -->
+  <div class="lang">
+    <h2>Privacy Policy (English)</h2>
+
+    <p>This add-on ("Signature Pad") lets users draw a handwritten signature
+    and insert it into a Google Sheets spreadsheet or a Google Docs document.
+    This policy explains how the add-on handles user data.</p>
+
+    <h3>1. Information we collect</h3>
+    <p><strong>Signature Pad does not collect, store, or transmit any personal information.</strong></p>
+    <ul>
+      <li>We do not collect account information, email addresses, or names.</li>
+      <li>We do not read document or spreadsheet content for any purpose other than inserting the image, and we never send it anywhere.</li>
+      <li>We do not store signature images on any external server.</li>
+      <li>We do not use analytics, advertising identifiers, or cookies.</li>
+    </ul>
+
+    <h3>2. How it works</h3>
+    <p>When a user draws a signature in the sidebar, the drawing is converted to a
+    PNG image in the browser and inserted directly into the currently open document
+    or spreadsheet. This happens entirely within the user's own Google account.
+    The image is never transmitted to any external service and is not retained
+    anywhere; the signature data is discarded as soon as it is inserted.</p>
+
+    <h3>3. Scopes requested and why</h3>
+    <ul>
+      <li><code>.../auth/spreadsheets.currentonly</code> — to access only the
+        spreadsheet the user currently has open, in order to insert the signature
+        image at the selected cell. No other spreadsheet is accessed.</li>
+      <li><code>.../auth/documents.currentonly</code> — to access only the document
+        the user currently has open, in order to insert the signature image at the
+        cursor position. No other document is accessed.</li>
+      <li><code>.../auth/script.container.ui</code> — to display the sidebar
+        interface where the signature is drawn.</li>
+    </ul>
+    <p>All three scopes are used solely for this single feature and for no other
+    purpose. No data is shared with third parties.</p>
+
+    <h3>4. Data retention and sharing</h3>
+    <p>Signature Pad operates no servers and maintains no database. There is
+    therefore no user data retained, and no data is sold, transferred, or shared
+    with any third party.</p>
+
+    <h3>5. Google API Services User Data Policy</h3>
+    <p>Signature Pad's use and transfer of information received from Google APIs
+    adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.</p>
+
+    <h3>6. Contact</h3>
+    <p>Questions about this policy may be directed to globalsales04@miraerokorea.kr</p>
+  </div>
+
+  <p class="meta">최종 수정일 / Last updated: 2026-12-02</p>
+
+</div>
+</body>
+</html>
