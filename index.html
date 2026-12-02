@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>전자서명 — Google Sheets · Docs 부가기능</title>
+<style>
+  :root {
+    --ink: #202124;
+    --muted: #5f6368;
+    --line: #e0e3e7;
+    --accent: #1a73e8;
+    --bg: #ffffff;
+    --card: #f8f9fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #e8eaed;
+      --muted: #9aa0a6;
+      --line: #3c4043;
+      --accent: #8ab4f8;
+      --bg: #1f1f1f;
+      --card: #2a2a2a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, 'Malgun Gothic', 'Segoe UI', sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 16px 80px; }
+
+  .hero { display: flex; align-items: center; gap: 18px; margin-bottom: 8px; }
+  .hero img { width: 64px; height: 64px; border-radius: 14px; }
+  h1 { font-size: 28px; margin: 0 0 2px; }
+  .tag { color: var(--muted); font-size: 15px; margin: 0; }
+
+  .lead { margin: 28px 0 40px; font-size: 17px; }
+
+  h2 { font-size: 19px; margin: 40px 0 12px; }
+
+  ol { padding-left: 20px; }
+  ol li { margin-bottom: 8px; }
+
+  .cards { display: grid; gap: 12px; margin-top: 12px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .card b { display: block; margin-bottom: 2px; }
+  .card span { color: var(--muted); font-size: 14px; }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 14px;
+  }
+  a { color: var(--accent); }
+  .en { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <img src="icon-128.png" alt="" />
+    <div>
+      <h1>전자서명</h1>
+      <p class="tag">Google Sheets · Google Docs 부가기능</p>
+    </div>
+  </div>
+
+  <p class="lead">계약서나 서류에 손글씨 서명을 직접 그려 넣습니다.
+  스캔하거나 인쇄할 필요 없이, 스프레드시트의 셀이나 문서의 커서 자리에
+  서명이 바로 들어갑니다.</p>
+
+  <h2>사용 방법</h2>
+  <ol>
+    <li>Google 스프레드시트 또는 Google 문서를 엽니다.</li>
+    <li>오른쪽 사이드 패널에서 전자서명 아이콘을 클릭합니다.</li>
+    <li><b>서명 패드 열기</b>를 누릅니다.</li>
+    <li>서명을 넣을 셀을 클릭하거나, 문서에서 커서를 둡니다.</li>
+    <li>패드에 마우스나 손가락으로 서명한 뒤 <b>넣기</b>를 누릅니다.</li>
+  </ol>
+  <p>패드는 열어둔 채로 여러 칸에 연달아 서명할 수 있습니다.
+  삽입할 이미지의 가로 크기도 조절할 수 있습니다.</p>
+
+  <h2>요청하는 권한</h2>
+  <div class="cards">
+    <div class="card">
+      <b>현재 열려 있는 스프레드시트</b>
+      <span>선택한 셀에 서명 이미지를 넣기 위해 사용합니다. 다른 스프레드시트에는 접근하지 않습니다.</span>
+    </div>
+    <div class="card">
+      <b>현재 열려 있는 문서</b>
+      <span>커서 위치에 서명 이미지를 넣기 위해 사용합니다. 다른 문서에는 접근하지 않습니다.</span>
+    </div>
+    <div class="card">
+      <b>사이드바 표시</b>
+      <span>서명을 그리는 화면을 띄우기 위해 사용합니다.</span>
+    </div>
+  </div>
+
+  <h2>개인정보</h2>
+  <p>전자서명은 어떠한 개인정보도 수집하거나 외부로 전송하지 않습니다.
+  그린 서명은 사용자의 Google 계정 안에서 바로 문서에 삽입되며 어디에도 저장되지 않습니다.
+  자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 참고하세요.</p>
+
+  <!-- English -->
+  <div class="en">
+    <h2>Signature Pad (English)</h2>
+    <p>Signature Pad lets you draw a handwritten signature and insert it directly
+    into a Google Sheets cell or at the cursor position in a Google Docs document —
+    no scanning or printing required.</p>
+
+    <p><b>How to use:</b> open a spreadsheet or document, click the Signature Pad
+    icon in the right-hand side panel, press <b>Open signature pad</b>, select the
+    target cell or place your cursor, draw your signature, and press <b>Insert</b>.</p>
+
+    <p><b>Permissions:</b> the add-on accesses only the spreadsheet or document you
+    currently have open, solely to insert the signature image, plus permission to
+    display its sidebar. No personal information is collected or transmitted; the
+    signature is inserted within your own Google account and is not stored anywhere.
+    See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+  </div>
+
+  <footer>
+    MIRAERO KOREA CO., LTD. · globalsales04@miraerokorea.kr<br />
+    <a href="privacy.html">개인정보처리방침 / Privacy Policy</a>
+  </footer>
+
+</div>
+</body>
+</html>
